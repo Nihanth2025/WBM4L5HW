@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: rgb(224, 128, 1);
+            color: rgb(13, 54, 236);
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h2>JavaScript Arrays</h2>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <p id="demo3"></p>
+        <h1>join() and pop()</h1>
+        <p id="myjoin"></p>
+        <p id="myfirstpop"></p>
+        <p id="mysecondpop"></p>
+        <h1>JavaScript Functions</h1>
+
+        <p id="demo"></p>
+    </center>
+
+    <script>
+        var fruits = ["Banana", "Orange", "Apple", "Mango"];
+        document.getElementById("myjoin").innerHTML = fruits.join(" * ");
+        document.getElementById("myfirstpop").innerHTML = fruits;
+        fruits.pop();
+        document.getElementById("mysecondpop").innerHTML = fruits;
+        var cars = [
+            "Coding",
+            "Magic",
+            "Learn"
+        ];
+        document.getElementById("demo1").innerHTML = "1. " + cars[0];
+        document.getElementById("demo2").innerHTML = "2. " + cars[1];
+        document.getElementById("demo3").innerHTML = "3. "  + cars[2];
+
+        function add(a, b) {
+        return a + b;
+        }
+
+        function average(a, b) {
+            return add(a,b) / 2;
+            
+        }
+        let result = average(10,202);
+        document.getElementById("demo").innerHTML = "Average function: " + result;
+
+
+    </script>
+</body>
+
+</html>
